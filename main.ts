@@ -41,10 +41,10 @@ const MAX_BUYER_SHARE = 0.65;
 
 // Sizing.
 const INITIAL_SOL = 0.03;
-const ADD_SOL = 0.06;
-const STAKE_SOL = 0.45; // most SOL into one coin
+const ADD_SOL = 0.08;
+const STAKE_SOL = 0.6; // most SOL into one coin
 const MAX_MAIN = 4; // breakout positions at once (one slot kept for probes)
-const MAX_EXPOSURE_SOL = 1.8;
+const MAX_EXPOSURE_SOL = 2.4;
 const ADD_MIN_GAP = 5; // slots between adds on one coin
 const BUY_SLIP_BPS = 1500;
 

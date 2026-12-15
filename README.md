@@ -8,21 +8,21 @@ net PnL. No real funds are traded.
 ## Strategy
 
 Fresh pump.fun launches are mostly bundled clusters that dump, so the bot
-ignores a curve until it is mature (at least 350 slots old). It then only
+ignores a curve until it is mature (at least 600 slots old). It then only
 buys a **breakout**: over a 45-slot window the curve must show at least
-0.9 SOL of net inflow from at least 4 distinct buyers, a price rise of
-6–120% still sitting within 4% of the window high, no single buyer
+1.5 SOL of net inflow from at least 6 distinct buyers, a price rise of
+6–80% still sitting within 4% of the window high, no single buyer
 dominating the flow, and inflow that is not fading in the newer half of
-the window. Real reserves at entry must be between 2.5 and 70 SOL.
+the window. Real reserves at entry must be between 4 and 50 SOL.
 
-The first buy is small (0.05 SOL, within the 1%-of-real-reserve order
+The first buy is small (0.03 SOL, within the 1%-of-real-reserve order
 cap). Size is pyramided only into strength — price at or above the last
-add and net flow still positive — up to 1.8 SOL per coin, at most 4
-breakout positions and 5 SOL total exposure.
+add and net flow still positive — up to 0.6 SOL per coin, at most 4
+breakout positions and 2.4 SOL total exposure.
 
-Exits are mechanical: an 18% stop against cost, a 26% trailing stop once
-the position has been at least 10% green, a fade exit when window net
-flow turns below −1.5 SOL, and a 1400-slot time cap. A curve may be
+Exits are mechanical: a 12% stop against cost, a 15% trailing stop once
+the position has been at least 6% green, a fade exit when window net
+flow turns below −0.8 SOL, and a 700-slot time cap. A curve may be
 re-entered at most twice, after a 200-slot cooldown.
 
 Guardrail probes keep the run above the minimum bar (round trips of at
