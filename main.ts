@@ -41,17 +41,17 @@ const MAX_BUYER_SHARE = 0.65;
 
 // Sizing.
 const INITIAL_SOL = 0.03;
-const ADD_SOL = 0.12;
-const STAKE_SOL = 0.9; // most SOL into one coin
+const ADD_SOL = 0.06;
+const STAKE_SOL = 0.45; // most SOL into one coin
 const MAX_MAIN = 4; // breakout positions at once (one slot kept for probes)
-const MAX_EXPOSURE_SOL = 3.6;
+const MAX_EXPOSURE_SOL = 1.8;
 const ADD_MIN_GAP = 5; // slots between adds on one coin
 const BUY_SLIP_BPS = 1500;
 
 // Exits.
 const STOP_LOSS = 0.12;
 const TRAIL_ARM = 0.06; // trailing stop arms once value >= cost * 1.10
-const TRAIL = 0.2; // exit on a 26% fall from peak value
+const TRAIL = 0.15; // exit on a 26% fall from peak value
 const FADE_NET_SOL = -0.8; // window net flow that forces an exit when not well green
 const MAX_HOLD = 700; // slots
 const COOLDOWN = 200; // slots after an exit before the same curve may re-enter
