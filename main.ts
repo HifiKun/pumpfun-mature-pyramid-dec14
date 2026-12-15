@@ -28,39 +28,39 @@ const TX_FEE_SOL = 0.000105; // base + priority fee per order
 
 // Entry signal.
 const WINDOW = 45; // slots of tape the breakout signal reads
-const MIN_AGE = 350; // slots since CreateEvent before a curve may be bought
-const MIN_REAL_SOL = 2.5;
-const MAX_REAL_SOL = 70;
-const MIN_NET_SOL = 0.9; // net inflow over the window
-const MIN_BUYS = 4;
-const MIN_BUYERS = 4;
+const MIN_AGE = 600; // slots since CreateEvent before a curve may be bought
+const MIN_REAL_SOL = 4;
+const MAX_REAL_SOL = 50;
+const MIN_NET_SOL = 1.5; // net inflow over the window
+const MIN_BUYS = 5;
+const MIN_BUYERS = 6;
 const MIN_PRICE_UP = 0.06;
-const MAX_PRICE_UP = 1.2;
+const MAX_PRICE_UP = 0.8;
 const NEAR_HIGH = 0.96;
 const MAX_BUYER_SHARE = 0.65;
 
 // Sizing.
-const INITIAL_SOL = 0.05;
-const ADD_SOL = 0.18;
-const STAKE_SOL = 1.8; // most SOL into one coin
+const INITIAL_SOL = 0.03;
+const ADD_SOL = 0.08;
+const STAKE_SOL = 0.6; // most SOL into one coin
 const MAX_MAIN = 4; // breakout positions at once (one slot kept for probes)
-const MAX_EXPOSURE_SOL = 5;
+const MAX_EXPOSURE_SOL = 2.4;
 const ADD_MIN_GAP = 5; // slots between adds on one coin
 const BUY_SLIP_BPS = 1500;
 
 // Exits.
-const STOP_LOSS = 0.18;
-const TRAIL_ARM = 0.1; // trailing stop arms once value >= cost * 1.10
-const TRAIL = 0.26; // exit on a 26% fall from peak value
-const FADE_NET_SOL = -1.5; // window net flow that forces an exit when not well green
-const MAX_HOLD = 1400; // slots
+const STOP_LOSS = 0.12;
+const TRAIL_ARM = 0.06; // trailing stop arms once value >= cost * 1.10
+const TRAIL = 0.15; // exit on a 26% fall from peak value
+const FADE_NET_SOL = -0.8; // window net flow that forces an exit when not well green
+const MAX_HOLD = 700; // slots
 const COOLDOWN = 200; // slots after an exit before the same curve may re-enter
 const MAX_ENTRIES = 2; // breakout entries per curve over the run
 
 // Guardrail probes.
 const PROBE_SOL = 0.012;
-const PROBE_TARGET_COINS = 24;
-const PROBE_PACE_SLOTS = 1500; // one distinct coin per this many elapsed slots, minimum pace
+const PROBE_TARGET_COINS = 28;
+const PROBE_PACE_SLOTS = 700; // one distinct coin per this many elapsed slots, minimum pace
 const PROBE_MIN_REAL_SOL = 5;
 
 interface Trade {
